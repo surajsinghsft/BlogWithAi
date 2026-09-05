@@ -5,6 +5,11 @@ import connectDB from "./configs/db.js";
 import adminRouter from "./routes/adminRoutes.js";
 import blogRouter from "./routes/blogRoutes.js";
 
+import dns from 'dns'; // or const dns = require('dns');
+dns.setServers(['8.8.8.8', '8.8.4.4']); // Forces Node to use Google's DNS
+
+
+
 const app = express();
 
 await connectDB();
